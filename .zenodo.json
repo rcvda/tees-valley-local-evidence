@@ -1,0 +1,11 @@
+{
+  "title": "Tees Valley Local Evidence — deprivation, business density, start-ups and VCSE density",
+  "description": "Local evidence for funding bids across the five Tees Valley local authorities and Tees Valley as a whole: deprivation (English Indices of Deprivation 2025), business density and business births (ONS Business Demography 2025), and VCSE density (RCVDA State of the Sector), with England benchmarks where available. Published by Redcar & Cleveland Voluntary Development Agency (RCVDA).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    { "name": "Neal, Peter", "orcid": "0009-0005-8101-5785", "affiliation": "Redcar & Cleveland Voluntary Development Agency (RCVDA)" }
+  ],
+  "keywords": ["deprivation", "business demography", "VCSE sector", "Tees Valley", "open data"]
+}

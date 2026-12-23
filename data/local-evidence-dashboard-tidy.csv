@@ -1,0 +1,62 @@
+area_level,area_code,area_name,measure,field,value
+borough,E06000005,Darlington,deprivation_imd2025,lsoas,66
+borough,E06000005,Darlington,deprivation_imd2025,lsoas_deciles_1_3,26
+borough,E06000005,Darlington,deprivation_imd2025,percent,39.4
+borough,E06000005,Darlington,business_density,active_businesses,3625
+borough,E06000005,Darlington,business_density,per_10k,319.7
+borough,E06000005,Darlington,startups_per_head,business_births,435
+borough,E06000005,Darlington,startups_per_head,per_10k,38.4
+borough,E06000005,Darlington,vcse_density,active_orgs,241
+borough,E06000005,Darlington,vcse_density,per_10k,21.3
+borough,E06000001,Hartlepool,deprivation_imd2025,lsoas,57
+borough,E06000001,Hartlepool,deprivation_imd2025,lsoas_deciles_1_3,35
+borough,E06000001,Hartlepool,deprivation_imd2025,percent,61.4
+borough,E06000001,Hartlepool,business_density,active_businesses,2420
+borough,E06000001,Hartlepool,business_density,per_10k,242.8
+borough,E06000001,Hartlepool,startups_per_head,business_births,295
+borough,E06000001,Hartlepool,startups_per_head,per_10k,29.6
+borough,E06000001,Hartlepool,vcse_density,active_orgs,245
+borough,E06000001,Hartlepool,vcse_density,per_10k,24.6
+borough,E06000002,Middlesbrough,deprivation_imd2025,lsoas,90
+borough,E06000002,Middlesbrough,deprivation_imd2025,lsoas_deciles_1_3,56
+borough,E06000002,Middlesbrough,deprivation_imd2025,percent,62.2
+borough,E06000002,Middlesbrough,business_density,active_businesses,4065
+borough,E06000002,Middlesbrough,business_density,per_10k,266.0
+borough,E06000002,Middlesbrough,startups_per_head,business_births,630
+borough,E06000002,Middlesbrough,startups_per_head,per_10k,41.2
+borough,E06000002,Middlesbrough,vcse_density,active_orgs,330
+borough,E06000002,Middlesbrough,vcse_density,per_10k,21.6
+borough,E06000003,Redcar & Cleveland,deprivation_imd2025,lsoas,88
+borough,E06000003,Redcar & Cleveland,deprivation_imd2025,lsoas_deciles_1_3,41
+borough,E06000003,Redcar & Cleveland,deprivation_imd2025,percent,46.6
+borough,E06000003,Redcar & Cleveland,business_density,active_businesses,3360
+borough,E06000003,Redcar & Cleveland,business_density,per_10k,240.8
+borough,E06000003,Redcar & Cleveland,startups_per_head,business_births,445
+borough,E06000003,Redcar & Cleveland,startups_per_head,per_10k,31.9
+borough,E06000003,Redcar & Cleveland,vcse_density,active_orgs,301
+borough,E06000003,Redcar & Cleveland,vcse_density,per_10k,21.6
+borough,E06000004,Stockton-on-Tees,deprivation_imd2025,lsoas,124
+borough,E06000004,Stockton-on-Tees,deprivation_imd2025,lsoas_deciles_1_3,51
+borough,E06000004,Stockton-on-Tees,deprivation_imd2025,percent,41.1
+borough,E06000004,Stockton-on-Tees,business_density,active_businesses,6295
+borough,E06000004,Stockton-on-Tees,business_density,per_10k,303.9
+borough,E06000004,Stockton-on-Tees,startups_per_head,business_births,815
+borough,E06000004,Stockton-on-Tees,startups_per_head,per_10k,39.3
+borough,E06000004,Stockton-on-Tees,vcse_density,active_orgs,460
+borough,E06000004,Stockton-on-Tees,vcse_density,per_10k,22.2
+combined area,tv,Tees Valley,deprivation_imd2025,lsoas,425
+combined area,tv,Tees Valley,deprivation_imd2025,lsoas_deciles_1_3,209
+combined area,tv,Tees Valley,deprivation_imd2025,percent,49.2
+combined area,tv,Tees Valley,business_density,active_businesses,19765
+combined area,tv,Tees Valley,business_density,per_10k,277.4
+combined area,tv,Tees Valley,startups_per_head,business_births,2620
+combined area,tv,Tees Valley,startups_per_head,per_10k,36.8
+combined area,tv,Tees Valley,vcse_density,active_orgs,1577
+combined area,tv,Tees Valley,vcse_density,per_10k,22.1
+country,E92000001,England,deprivation_imd2025,lsoas,33755
+country,E92000001,England,deprivation_imd2025,lsoas_deciles_1_3,10126
+country,E92000001,England,deprivation_imd2025,percent,30.0
+country,E92000001,England,business_density,active_businesses,2547940
+country,E92000001,England,business_density,per_10k,433.1
+country,E92000001,England,startups_per_head,business_births,290280
+country,E92000001,England,startups_per_head,per_10k,49.3

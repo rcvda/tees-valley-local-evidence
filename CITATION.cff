@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Tees Valley Local Evidence - deprivation, business density, start-ups and VCSE density"
+abstract: "Local evidence for funding bids across the five Tees Valley authorities and Tees Valley as a whole: deprivation (IoD2025), business density and start-ups (ONS Business Demography 2025) and VCSE density (RCVDA State of the Sector), with England benchmarks where available."
+type: dataset
+authors:
+  - family-names: "Neal"
+    given-names: "Peter"
+    orcid: "https://orcid.org/0009-0005-8101-5785"
+    affiliation: "Redcar and Cleveland Voluntary Development Agency (RCVDA)"
+repository-code: "https://github.com/rcvda/tees-valley-local-evidence"
+license: CC-BY-4.0
+keywords:
+  - "deprivation"
+  - "business demography"
+  - "VCSE sector"
+  - "Tees Valley"
+  - "open data"

@@ -1,0 +1,216 @@
+{
+ "generated": "2026-12-22T13:20:11+00:00",
+ "data_year_business": "2025",
+ "vcse_feed_date": "2026-12-14",
+ "sources": {
+  "deprivation": {
+   "name": "MHCLG, English Indices of Deprivation 2025",
+   "file": "File_7_IoD2025_All_Ranks_Scores_Deciles_Population_Denominators.csv"
+  },
+  "business": {
+   "name": "ONS Business Demography 2025",
+   "note": "Counts control-rounded to base 5",
+   "url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable"
+  },
+  "population": {
+   "name": "ONS mid-2025 population estimates (Nomis)"
+  },
+  "vcse": {
+   "name": "RCVDA State of the Sector",
+   "feed_date": "2026-12-14"
+  }
+ },
+ "areas": {
+  "E06000005": {
+   "name": "Darlington",
+   "level": "borough",
+   "population_mid2025": 113402,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 66,
+     "lsoas_deciles_1_3": 26,
+     "percent": 39.4,
+     "sentence": "26 of Darlington's 66 neighbourhoods (39.4%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 3625,
+     "per_10k": 319.7,
+     "sentence": "Darlington has 319.7 active businesses per 10,000 people (3,625 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 435,
+     "per_10k": 38.4,
+     "sentence": "Darlington had 38.4 new businesses (business births) per 10,000 people in 2025 (435 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 241,
+     "per_10k": 21.3,
+     "sentence": "Darlington has 21.3 active voluntary and community organisations per 10,000 people (241 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "E06000001": {
+   "name": "Hartlepool",
+   "level": "borough",
+   "population_mid2025": 99656,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 57,
+     "lsoas_deciles_1_3": 35,
+     "percent": 61.4,
+     "sentence": "35 of Hartlepool's 57 neighbourhoods (61.4%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 2420,
+     "per_10k": 242.8,
+     "sentence": "Hartlepool has 242.8 active businesses per 10,000 people (2,420 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 295,
+     "per_10k": 29.6,
+     "sentence": "Hartlepool had 29.6 new businesses (business births) per 10,000 people in 2025 (295 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 245,
+     "per_10k": 24.6,
+     "sentence": "Hartlepool has 24.6 active voluntary and community organisations per 10,000 people (245 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "E06000002": {
+   "name": "Middlesbrough",
+   "level": "borough",
+   "population_mid2025": 152795,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 90,
+     "lsoas_deciles_1_3": 56,
+     "percent": 62.2,
+     "sentence": "56 of Middlesbrough's 90 neighbourhoods (62.2%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 4065,
+     "per_10k": 266.0,
+     "sentence": "Middlesbrough has 266.0 active businesses per 10,000 people (4,065 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 630,
+     "per_10k": 41.2,
+     "sentence": "Middlesbrough had 41.2 new businesses (business births) per 10,000 people in 2025 (630 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 330,
+     "per_10k": 21.6,
+     "sentence": "Middlesbrough has 21.6 active voluntary and community organisations per 10,000 people (330 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "E06000003": {
+   "name": "Redcar & Cleveland",
+   "level": "borough",
+   "population_mid2025": 139541,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 88,
+     "lsoas_deciles_1_3": 41,
+     "percent": 46.6,
+     "sentence": "41 of Redcar & Cleveland's 88 neighbourhoods (46.6%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 3360,
+     "per_10k": 240.8,
+     "sentence": "Redcar & Cleveland has 240.8 active businesses per 10,000 people (3,360 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 445,
+     "per_10k": 31.9,
+     "sentence": "Redcar & Cleveland had 31.9 new businesses (business births) per 10,000 people in 2025 (445 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 301,
+     "per_10k": 21.6,
+     "sentence": "Redcar & Cleveland has 21.6 active voluntary and community organisations per 10,000 people (301 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "E06000004": {
+   "name": "Stockton-on-Tees",
+   "level": "borough",
+   "population_mid2025": 207158,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 124,
+     "lsoas_deciles_1_3": 51,
+     "percent": 41.1,
+     "sentence": "51 of Stockton-on-Tees's 124 neighbourhoods (41.1%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 6295,
+     "per_10k": 303.9,
+     "sentence": "Stockton-on-Tees has 303.9 active businesses per 10,000 people (6,295 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 815,
+     "per_10k": 39.3,
+     "sentence": "Stockton-on-Tees had 39.3 new businesses (business births) per 10,000 people in 2025 (815 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 460,
+     "per_10k": 22.2,
+     "sentence": "Stockton-on-Tees has 22.2 active voluntary and community organisations per 10,000 people (460 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "tv": {
+   "name": "Tees Valley",
+   "level": "combined area",
+   "population_mid2025": 712552,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 425,
+     "lsoas_deciles_1_3": 209,
+     "percent": 49.2,
+     "sentence": "209 of Tees Valley's 425 neighbourhoods (49.2%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 19765,
+     "per_10k": 277.4,
+     "sentence": "Tees Valley has 277.4 active businesses per 10,000 people (19,765 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 2620,
+     "per_10k": 36.8,
+     "sentence": "Tees Valley had 36.8 new businesses (business births) per 10,000 people in 2025 (2,620 births) (ONS Business Demography, 2025)."
+    },
+    "vcse_density": {
+     "active_orgs": 1577,
+     "per_10k": 22.1,
+     "sentence": "Tees Valley has 22.1 active voluntary and community organisations per 10,000 people (1,577 organisations) (RCVDA State of the Sector, 2026-12-14)."
+    }
+   }
+  },
+  "E92000001": {
+   "name": "England",
+   "level": "country",
+   "population_mid2025": 58834812,
+   "measures": {
+    "deprivation_imd2025": {
+     "lsoas": 33755,
+     "lsoas_deciles_1_3": 10126,
+     "percent": 30.0,
+     "sentence": "10126 of England's 33755 neighbourhoods (30.0%) are among the most deprived 30% in England (IMD deciles 1-3) (MHCLG, Indices of Deprivation 2025)."
+    },
+    "business_density": {
+     "active_businesses": 2547940,
+     "per_10k": 433.1,
+     "sentence": "England has 433.1 active businesses per 10,000 people (2,547,940 businesses) (ONS Business Demography, 2025)."
+    },
+    "startups_per_head": {
+     "business_births": 290280,
+     "per_10k": 49.3,
+     "sentence": "England had 49.3 new businesses (business births) per 10,000 people in 2025 (290,280 births) (ONS Business Demography, 2025)."
+    }
+   }
+  }
+ }
+}
