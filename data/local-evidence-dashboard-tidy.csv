@@ -53,6 +53,13 @@ combined area,tv,Tees Valley,startups_per_head,business_births,2620
 combined area,tv,Tees Valley,startups_per_head,per_10k,36.8
 combined area,tv,Tees Valley,vcse_density,active_orgs,1577
 combined area,tv,Tees Valley,vcse_density,per_10k,22.1
+region,ne,North East,deprivation_imd2025,lsoas,1682
+region,ne,North East,deprivation_imd2025,lsoas_deciles_1_3,806
+region,ne,North East,deprivation_imd2025,percent,47.9
+region,ne,North East,business_density,active_businesses,77985
+region,ne,North East,business_density,per_10k,282.3
+region,ne,North East,startups_per_head,business_births,9685
+region,ne,North East,startups_per_head,per_10k,35.1
 country,E92000001,England,deprivation_imd2025,lsoas,33755
 country,E92000001,England,deprivation_imd2025,lsoas_deciles_1_3,10126
 country,E92000001,England,deprivation_imd2025,percent,30.0
