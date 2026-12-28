@@ -84,6 +84,7 @@ def main():
     per,eng,ne=imd(store); pop=population(store); active,births=business(store,DATA_YEAR)
     vj=json.load(open(a.vcse)); vlatest=vj["latest"]; vs=vj["snapshots"]; vsnap=vs[vlatest] if isinstance(vs,dict) else vs[-1]
     vcse={c:vsnap.get(VCSE_KEY[c],{}).get("active") for c in TV}; vcse_tv=vsnap.get("Tees Valley",{}).get("active")
+    bylsoa=vsnap.get("by_lsoa",{})
     tv_lsoa=sum(per[c]["lsoa"] for c in TV); tv_d13=sum(per[c]["d13"] for c in TV)
     tv_pop=sum(pop[c] for c in TV); tv_active=sum(active[c] for c in TV); tv_births=sum(births[c] for c in TV)
 
@@ -126,9 +127,14 @@ def main():
         with open(f,encoding="utf-8-sig") as fh:
             for row in csv.DictReader(fh):
                 c=row["Local Authority District code (2024)"]
-                if c in TV: out[row["LSOA code (2021)"]]={"name":row["LSOA name (2021)"],"borough":c,"decile":int(row["Index of Multiple Deprivation (IMD) Decile (where 1 is most deprived 10% of LSOAs)"])}
+                if c in TV:
+                    l=row["LSOA code (2021)"]; lp=int(row["Total population: mid 2022"])
+                    a=bylsoa.get(l,{}).get("active",0)
+                    out[l]={"name":row["LSOA name (2021)"],"borough":c,
+                            "decile":int(row["Index of Multiple Deprivation (IMD) Decile (where 1 is most deprived 10% of LSOAs)"]),
+                            "pop":lp,"vcse_active":a,"vcse_per10k":dens(a,lp)}
         return out
-    (outdir/"local-evidence-lsoa-lookup.json").write_text(json.dumps({"generated":payload["generated"],"note":"Tees Valley LSOAs (2021) -> IMD 2025 decile + borough.","lsoas":lsoa_lookup()}))
+    (outdir/"local-evidence-lsoa-lookup.json").write_text(json.dumps({"generated":payload["generated"],"vcse_feed_date":vlatest,"note":"Tees Valley LSOAs (2021): IMD 2025 decile + borough; VCFSE active orgs and density per 10,000 people (LSOA pop mid-2022), counted by each organisation's registered address (RCVDA State of the Sector).","lsoas":lsoa_lookup()}))
     rows=[]
     for code,b in areas.items():
         for mk,m in b["measures"].items():

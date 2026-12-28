@@ -24,8 +24,8 @@ borough,E06000002,Middlesbrough,business_density,active_businesses,4065
 borough,E06000002,Middlesbrough,business_density,per_10k,266.0
 borough,E06000002,Middlesbrough,startups_per_head,business_births,630
 borough,E06000002,Middlesbrough,startups_per_head,per_10k,41.2
-borough,E06000002,Middlesbrough,vcse_density,active_orgs,330
-borough,E06000002,Middlesbrough,vcse_density,per_10k,21.6
+borough,E06000002,Middlesbrough,vcse_density,active_orgs,329
+borough,E06000002,Middlesbrough,vcse_density,per_10k,21.5
 borough,E06000003,Redcar & Cleveland,deprivation_imd2025,lsoas,88
 borough,E06000003,Redcar & Cleveland,deprivation_imd2025,lsoas_deciles_1_3,41
 borough,E06000003,Redcar & Cleveland,deprivation_imd2025,percent,46.6
@@ -33,7 +33,7 @@ borough,E06000003,Redcar & Cleveland,business_density,active_businesses,3360
 borough,E06000003,Redcar & Cleveland,business_density,per_10k,240.8
 borough,E06000003,Redcar & Cleveland,startups_per_head,business_births,445
 borough,E06000003,Redcar & Cleveland,startups_per_head,per_10k,31.9
-borough,E06000003,Redcar & Cleveland,vcse_density,active_orgs,301
+borough,E06000003,Redcar & Cleveland,vcse_density,active_orgs,302
 borough,E06000003,Redcar & Cleveland,vcse_density,per_10k,21.6
 borough,E06000004,Stockton-on-Tees,deprivation_imd2025,lsoas,124
 borough,E06000004,Stockton-on-Tees,deprivation_imd2025,lsoas_deciles_1_3,51
@@ -42,8 +42,8 @@ borough,E06000004,Stockton-on-Tees,business_density,active_businesses,6295
 borough,E06000004,Stockton-on-Tees,business_density,per_10k,303.9
 borough,E06000004,Stockton-on-Tees,startups_per_head,business_births,815
 borough,E06000004,Stockton-on-Tees,startups_per_head,per_10k,39.3
-borough,E06000004,Stockton-on-Tees,vcse_density,active_orgs,460
-borough,E06000004,Stockton-on-Tees,vcse_density,per_10k,22.2
+borough,E06000004,Stockton-on-Tees,vcse_density,active_orgs,462
+borough,E06000004,Stockton-on-Tees,vcse_density,per_10k,22.3
 combined area,tv,Tees Valley,deprivation_imd2025,lsoas,425
 combined area,tv,Tees Valley,deprivation_imd2025,lsoas_deciles_1_3,209
 combined area,tv,Tees Valley,deprivation_imd2025,percent,49.2
@@ -51,8 +51,8 @@ combined area,tv,Tees Valley,business_density,active_businesses,19765
 combined area,tv,Tees Valley,business_density,per_10k,277.4
 combined area,tv,Tees Valley,startups_per_head,business_births,2620
 combined area,tv,Tees Valley,startups_per_head,per_10k,36.8
-combined area,tv,Tees Valley,vcse_density,active_orgs,1577
-combined area,tv,Tees Valley,vcse_density,per_10k,22.1
+combined area,tv,Tees Valley,vcse_density,active_orgs,1579
+combined area,tv,Tees Valley,vcse_density,per_10k,22.2
 region,ne,North East,deprivation_imd2025,lsoas,1682
 region,ne,North East,deprivation_imd2025,lsoas_deciles_1_3,806
 region,ne,North East,deprivation_imd2025,percent,47.9

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-23T14:50:53+00:00",
+ "generated": "2026-12-28T08:13:59-04:00",
  "data_year_business": "2025",
- "vcse_feed_date": "2026-12-14",
+ "vcse_feed_date": "2026-12-27",
  "benchmarks": [
   "ne",
   "E92000001"
@@ -19,7 +19,7 @@
   },
   "vcse": {
    "name": "RCVDA State of the Sector",
-   "feed_date": "2026-12-14"
+   "feed_date": "2026-12-27"
   }
  },
  "areas": {
@@ -47,7 +47,7 @@
     "vcse_density": {
      "active_orgs": 241,
      "per_10k": 21.3,
-     "sentence": "Darlington has 21.3 active voluntary and community organisations per 10,000 people (241 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "sentence": "Darlington has 21.3 active voluntary and community organisations per 10,000 people (241 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
@@ -75,7 +75,7 @@
     "vcse_density": {
      "active_orgs": 245,
      "per_10k": 24.6,
-     "sentence": "Hartlepool has 24.6 active voluntary and community organisations per 10,000 people (245 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "sentence": "Hartlepool has 24.6 active voluntary and community organisations per 10,000 people (245 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
@@ -101,9 +101,9 @@
      "sentence": "Middlesbrough had 41.2 new businesses (business births) per 10,000 people in 2025 (630 births) (ONS Business Demography, 2025)."
     },
     "vcse_density": {
-     "active_orgs": 330,
-     "per_10k": 21.6,
-     "sentence": "Middlesbrough has 21.6 active voluntary and community organisations per 10,000 people (330 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "active_orgs": 329,
+     "per_10k": 21.5,
+     "sentence": "Middlesbrough has 21.5 active voluntary and community organisations per 10,000 people (329 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
@@ -129,9 +129,9 @@
      "sentence": "Redcar & Cleveland had 31.9 new businesses (business births) per 10,000 people in 2025 (445 births) (ONS Business Demography, 2025)."
     },
     "vcse_density": {
-     "active_orgs": 301,
+     "active_orgs": 302,
      "per_10k": 21.6,
-     "sentence": "Redcar & Cleveland has 21.6 active voluntary and community organisations per 10,000 people (301 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "sentence": "Redcar & Cleveland has 21.6 active voluntary and community organisations per 10,000 people (302 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
@@ -157,9 +157,9 @@
      "sentence": "Stockton-on-Tees had 39.3 new businesses (business births) per 10,000 people in 2025 (815 births) (ONS Business Demography, 2025)."
     },
     "vcse_density": {
-     "active_orgs": 460,
-     "per_10k": 22.2,
-     "sentence": "Stockton-on-Tees has 22.2 active voluntary and community organisations per 10,000 people (460 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "active_orgs": 462,
+     "per_10k": 22.3,
+     "sentence": "Stockton-on-Tees has 22.3 active voluntary and community organisations per 10,000 people (462 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
@@ -185,9 +185,9 @@
      "sentence": "Tees Valley had 36.8 new businesses (business births) per 10,000 people in 2025 (2,620 births) (ONS Business Demography, 2025)."
     },
     "vcse_density": {
-     "active_orgs": 1577,
-     "per_10k": 22.1,
-     "sentence": "Tees Valley has 22.1 active voluntary and community organisations per 10,000 people (1,577 organisations) (RCVDA State of the Sector, 2026-12-14)."
+     "active_orgs": 1579,
+     "per_10k": 22.2,
+     "sentence": "Tees Valley has 22.2 active voluntary and community organisations per 10,000 people (1,579 organisations) (RCVDA State of the Sector, 2026-12-27)."
     }
    }
   },
